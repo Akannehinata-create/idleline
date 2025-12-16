@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Akanne Hinata</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="loading">Loading...</div>
+
+<button class="theme-btn" onclick="toggleTheme()">🎨</button>
+
+<main class="container fade">
+  <img src="8df79e84002edb4a8686960325ebcc0a.jpg" class="avatar">
+  <h1>Akanne Hinata</h1>
+  <p class="bio">Introvert • Coding • Anime</p>
+
+  <div class="counter">Visitor: <span id="count">0</span></div>
+
+  <a class="btn" href="https://tiktok.com/@Cheiisy2" target="_blank">TikTok</a>
+  <a class="btn" href="https://github.com/Akanne Hinata-create" target="_blank">GitHub</a>
+  <a class="btn" href="#" onclick="openLogin()">Login</a>
+
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JS</span>
+    <span>Beginner</span>
+  </div>
+</main>
+
+
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <span class="close" onclick="closeLogin()">✕</span>
+    <h2>Login</h2>
+    <input type="text" placeholder="Username">
+    <input type="password" placeholder="Password">
+    <button onclick="fakeLogin()">Masuk</button>
+    <p id="loginMsg"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
